@@ -1,0 +1,4 @@
+site_name: Assistente de Lances WEB - Documentação
+theme: readthedocs
+nav:
+  - Início: index.md

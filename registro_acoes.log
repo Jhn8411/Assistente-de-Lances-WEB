@@ -1,0 +1,91 @@
+2026-04-23 23:12:19,598 - INFO - --- SISTEMA INICIADO ---
+2026-04-23 23:12:23,942 - INFO - Usuário autenticado: Teste
+2026-04-23 23:12:29,773 - INFO - URL de monitoramento definida: https://leilo.com.br/leilao/goiania-goias/imoveis/4-excelentes-lotes-em-piracanjuba/go/ano.2023/6845ab23-31bb-11f1-86d7-0242ac50004b
+2026-04-23 23:12:55,798 - INFO - XPath definido pelo usuário: //*[@id="padding-container"]/main/div[2]/div[3]/div/div/div[2]/div/div[1]/div/div[1]/div[3]/div[2]/div/div/div/div/div[1]/span[2]
+2026-04-23 23:13:10,264 - INFO - URL do Forms definida: https://docs.google.com/forms/d/e/1FAIpQLSdN1CimzcO6L1mEQ6libbnPbsY7idW_4oBEf980sS-XFF_Cow/viewform?usp=dialog
+2026-04-23 23:13:10,269 - INFO - ====== WebDriver manager ======
+2026-04-23 23:13:11,141 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-23 23:13:11,513 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-23 23:13:11,857 - INFO - Driver [C:\Users\João\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-23 23:13:12,975 - INFO - Navegador aberto. Acessando https://leilo.com.br/leilao/goiania-goias/imoveis/4-excelentes-lotes-em-piracanjuba/go/ano.2023/6845ab23-31bb-11f1-86d7-0242ac50004b...
+2026-04-23 23:13:20,695 - INFO - Valor inicial identificado: 9h46m38s
+2026-04-23 23:13:30,714 - INFO - Alteração detectada! Antigo: 9h46m38s | Novo: 9h46m28s
+2026-04-23 23:13:30,715 - INFO - Iniciando registro da alteração no Google Forms...
+2026-04-23 23:13:31,815 - ERROR - Falha ao interagir com Forms: Message: element not interactable
+  (Session info: chrome=147.0.7727.102); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x4fb373+10553]
+	chromedriver!GetHandleVerifier [0x4fb4a4+10684]
+	chromedriver!(No symbol) [0x301c4e]
+	chromedriver!(No symbol) [0x346adf]
+	chromedriver!(No symbol) [0x345830]
+	chromedriver!(No symbol) [0x36d86c]
+	chromedriver!(No symbol) [0x3414f4]
+	chromedriver!(No symbol) [0x36da34]
+	chromedriver!(No symbol) [0x38aa36]
+	chromedriver!(No symbol) [0x36d606]
+	chromedriver!(No symbol) [0x340039]
+	chromedriver!(No symbol) [0x340df4]
+	chromedriver!GetHandleVerifier [0x77ddb4+292f94]
+	chromedriver!GetHandleVerifier [0x77937d+28e55d]
+	chromedriver!GetHandleVerifier [0x798215+2ad3f5]
+	chromedriver!GetHandleVerifier [0x514c18+29df8]
+	chromedriver!GetHandleVerifier [0x51c6fd+318dd]
+	chromedriver!GetHandleVerifier [0x503c78+18e58]
+	chromedriver!GetHandleVerifier [0x503e42+19022]
+	chromedriver!GetHandleVerifier [0x4ed45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x76105d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7760d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7760d7c1+231]
+
+2026-04-23 23:13:41,859 - INFO - Alteração detectada! Antigo: 9h46m28s | Novo: 9h46m17s
+2026-04-23 23:13:41,859 - INFO - Iniciando registro da alteração no Google Forms...
+2026-04-23 23:13:42,666 - INFO - Dados inseridos no formulário: Antigo=9h46m28s, Novo=9h46m17s
+2026-04-23 23:13:46,171 - INFO - Registro no Google Forms concluído com sucesso!
+2026-04-23 23:13:56,256 - INFO - Alteração detectada! Antigo: 9h46m17s | Novo: 9h46m3s
+2026-04-23 23:13:56,256 - INFO - Iniciando registro da alteração no Google Forms...
+2026-04-23 23:13:57,115 - INFO - Dados inseridos no formulário: Antigo=9h46m17s, Novo=9h46m3s
+2026-04-23 23:14:00,538 - INFO - Registro no Google Forms concluído com sucesso!
+2026-04-23 23:14:10,640 - INFO - Alteração detectada! Antigo: 9h46m3s | Novo: 9h45m49s
+2026-04-23 23:14:10,641 - INFO - Iniciando registro da alteração no Google Forms...
+2026-04-23 23:14:11,312 - INFO - Dados inseridos no formulário: Antigo=9h46m3s, Novo=9h45m49s
+2026-04-23 23:14:14,794 - INFO - Registro no Google Forms concluído com sucesso!
+2026-04-23 23:14:17,432 - INFO - Monitoramento encerrado manualmente pelo usuário.
+2026-04-23 23:14:17,433 - INFO - --- SISTEMA ENCERRADO ---
+2026-04-23 23:14:17,436 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None)': /session/7d15069a717a952577d7b8dbb26c7f4c
+2026-04-23 23:14:21,532 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60140): Failed to establish a new connection: [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente")': /session/7d15069a717a952577d7b8dbb26c7f4c
+2026-04-23 23:14:25,597 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60140): Failed to establish a new connection: [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente")': /session/7d15069a717a952577d7b8dbb26c7f4c
+2026-04-24 00:17:46,769 - INFO - --- SISTEMA INICIADO ---
+2026-04-24 00:18:43,216 - INFO - Usuário autenticado: Camilinha testes
+2026-04-24 00:18:45,962 - INFO - URL de monitoramento definida: https://leilo.com.br/leilao/goiania-goias/imoveis/4-excelentes-lotes-em-piracanjuba/go/ano.2023/6845ab23-31bb-11f1-86d7-0242ac50004b
+2026-04-24 00:19:07,896 - INFO - XPath definido pelo usuário: //*[@id="padding-container"]/main/div[2]/div[3]/div/div/div[2]/div/div[1]/div/div[1]/div[3]/div[2]/div/div/div/div/div[1]/span[2]
+2026-04-24 00:19:30,693 - INFO - URL do Forms definida: https://docs.google.com/forms/d/e/1FAIpQLSdN1CimzcO6L1mEQ6libbnPbsY7idW_4oBEf980sS-XFF_Cow/viewform?usp=dialog
+2026-04-24 00:19:30,698 - INFO - ====== WebDriver manager ======
+2026-04-24 00:19:31,643 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-24 00:19:32,004 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-24 00:19:32,341 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-24 00:19:33,140 - INFO - WebDriver version 147.0.7727.117 selected
+2026-04-24 00:19:33,144 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/147.0.7727.117/win32/chromedriver-win32.zip
+2026-04-24 00:19:33,144 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/147.0.7727.117/win32/chromedriver-win32.zip
+2026-04-24 00:19:33,500 - INFO - Driver downloading response is 200
+2026-04-24 00:19:34,363 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-24 00:19:34,794 - INFO - Driver has been saved in cache [C:\Users\João\.wdm\drivers\chromedriver\win64\147.0.7727.117]
+2026-04-24 00:19:36,603 - INFO - Navegador aberto. Acessando https://leilo.com.br/leilao/goiania-goias/imoveis/4-excelentes-lotes-em-piracanjuba/go/ano.2023/6845ab23-31bb-11f1-86d7-0242ac50004b...
+2026-04-24 00:19:39,361 - INFO - Valor inicial identificado: 8h40m19s
+2026-04-24 00:19:49,391 - INFO - Alteração detectada! Antigo: 8h40m19s | Novo: 8h40m9s
+2026-04-24 00:19:49,392 - INFO - Iniciando registro da alteração no Google Forms...
+2026-04-24 00:19:50,621 - INFO - Dados inseridos no formulário: Antigo=8h40m19s, Novo=8h40m9s
+2026-04-24 00:19:54,179 - INFO - Registro no Google Forms concluído com sucesso!
+2026-04-24 00:20:04,275 - INFO - Alteração detectada! Antigo: 8h40m9s | Novo: 8h39m55s
+2026-04-24 00:20:04,275 - INFO - Iniciando registro da alteração no Google Forms...
+2026-04-24 00:20:05,061 - INFO - Dados inseridos no formulário: Antigo=8h40m9s, Novo=8h39m55s
+2026-04-24 00:20:09,290 - INFO - Registro no Google Forms concluído com sucesso!
+2026-04-24 00:20:19,412 - INFO - Alteração detectada! Antigo: 8h39m55s | Novo: 8h39m40s
+2026-04-24 00:20:19,412 - INFO - Iniciando registro da alteração no Google Forms...
+2026-04-24 00:20:20,342 - INFO - Dados inseridos no formulário: Antigo=8h39m55s, Novo=8h39m40s
+2026-04-24 00:20:24,245 - INFO - Registro no Google Forms concluído com sucesso!
+2026-04-24 00:20:24,272 - INFO - Monitoramento encerrado manualmente pelo usuário.
+2026-04-24 00:20:24,274 - INFO - --- SISTEMA ENCERRADO ---
+2026-04-24 00:20:28,355 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=65107): Failed to establish a new connection: [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente")': /session/45a7f35f3e839665106eca968d856608
+2026-04-24 00:20:32,442 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=65107): Failed to establish a new connection: [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente")': /session/45a7f35f3e839665106eca968d856608
+2026-04-24 00:20:36,525 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=65107): Failed to establish a new connection: [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente")': /session/45a7f35f3e839665106eca968d856608
